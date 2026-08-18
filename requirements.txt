@@ -1,0 +1,5 @@
+deepface>=0.0.89
+scikit-learn>=1.0
+numpy>=1.21
+Pillow>=9.0
+tf-keras

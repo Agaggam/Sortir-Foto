@@ -1,0 +1,74 @@
+============================================================
+  LAPORAN SORTIR FOTO BERDASARKAN WAJAH
+============================================================
+
+  Tanggal          : 2026-02-17 12:06:26
+  Folder input     : C:\Kuliah\foto
+  Folder output    : C:\Sortir foto\hasil_sortir
+  Tolerance        : 1.0
+  Waktu proses     : 25.0 detik
+
+------------------------------------------------------------
+  RINGKASAN
+------------------------------------------------------------
+  Total foto       : 15
+  Total wajah      : 2
+  Jumlah orang     : 2
+  Foto tanpa wajah : 13
+  Error            : 0
+
+------------------------------------------------------------
+  DETAIL PENGELOMPOKAN
+------------------------------------------------------------
+
+  >> Ashcan (1 foto)
+  ────────────────────────────────────────
+     - Cuplikan layar 2025-10-08 113615.png
+
+  >> Dokumen (4 foto)
+  ────────────────────────────────────────
+     - Muhammad Fadhil Yusran Zuhair_202310370311293_TEKNIK INFORMATIKA_Kelas F.jpg
+     - Muhammad Fadhil Yusran Zuhair_202310370311293_TEKNIK INFORMATIKA_Kelas F.png
+     - WhatsApp Image 2025-11-07 at 13.32.49_94dccee8.jpg
+     - m.png
+
+  >> Labrador Retriever (1 foto)
+  ────────────────────────────────────────
+     - Cuplikan layar 2025-10-08 115508.png
+
+  >> Library (1 foto)
+  ────────────────────────────────────────
+     - Screenshot 2026-01-05 174557.png
+
+  >> Orang_1 (1 foto)
+  ────────────────────────────────────────
+     - Cuplikan layar 2025-10-08 114138.png
+
+  >> Orang_2 (1 foto)
+  ────────────────────────────────────────
+     - Gambar WhatsApp 2024-06-29 pukul 07.24.58_cc9c739a.jpg
+
+  >> Panpipe (1 foto)
+  ────────────────────────────────────────
+     - Cuplikan layar 2025-06-26 163251.png
+
+  >> Prison (1 foto)
+  ────────────────────────────────────────
+     - Screenshot 2026-01-05 175052.png
+
+  >> Shield (2 foto)
+  ────────────────────────────────────────
+     - Logo_umm.webp
+     - uUMM.jpg
+
+  >> Shower Curtain (1 foto)
+  ────────────────────────────────────────
+     - Cuplikan layar 2025-10-08 113523.png
+
+  >> Wig (1 foto)
+  ────────────────────────────────────────
+     - WhatsApp Image 2025-11-07 at 10.52.32_763d70e0.jpg
+
+============================================================
+  Dibuat oleh: Sortir Foto v1.0
+============================================================
